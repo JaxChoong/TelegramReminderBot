@@ -1,0 +1,5 @@
+com/jax/reminder/Reminder.class
+com/jax/reminder/ReminderDaemon.class
+com/jax/reminder/DatabaseManager.class
+com/jax/reminder/Main.class
+com/jax/reminder/TelegramService.class
